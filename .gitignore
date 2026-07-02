@@ -1,0 +1,28 @@
+# Ambientes virtuais
+venv/
+.venv/
+env/
+ENV/
+
+# Cache e artefatos do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Logs gerados em execucao
+logs/*
+!logs/.gitkeep
+
+# Capturas de tela geradas em execucao (evidencias ficam fora do versionamento)
+screenshots/*
+!screenshots/.gitkeep
+
+# Configuracoes de editor / sistema operacional
+.vscode/
+.idea/
+.DS_Store
+
+# Cache do webdriver-manager (caso seja apontado para o projeto)
+.wdm/

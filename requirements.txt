@@ -1,0 +1,8 @@
+# Dependencias do MathListBot
+# Testado com Python 3.13.5
+
+# Automacao do navegador
+selenium==4.27.1
+
+# Gerencia o download e a versao do ChromeDriver automaticamente
+webdriver-manager==4.0.2
